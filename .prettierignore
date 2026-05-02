@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+dist
+build
+coverage
+*.lock
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+public
+.vercel
+.env
+.env.local
+.env.production.local
+.env.development.local
