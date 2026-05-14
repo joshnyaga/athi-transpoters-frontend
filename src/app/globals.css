@@ -34,7 +34,9 @@ html,
 body {
   background: var(--color-light-grey);
   scroll-behavior: smooth;
-  overflow-x: hidden;
+  scroll-padding-top: 64px;
+  /* clip instead of hidden — prevents horizontal scroll without breaking sticky positioning */
+  overflow-x: clip;
 }
 
 body {

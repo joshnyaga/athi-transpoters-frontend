@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Manrope, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
-import { Header, Footer } from '@/components/layout';
+import { Header } from '@/components/layout';
 import { SITE_CONFIG } from '@/lib/constants';
 
 const manrope = Manrope({
@@ -51,11 +51,8 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-title" content="AthiTransporters" />
       </head>
       <body style={{ fontFamily: 'var(--font-manrope)' }}>
-        <div className="mx-auto flex min-h-screen flex-col md:items-center">
-          <Header />
-          <main className="w-full px-4 sm:px-8 md:px-8 lg:px-56">{children}</main>
-          <Footer />
-        </div>
+        <Header />
+        <main>{children}</main>
       </body>
     </html>
   );
